@@ -49,12 +49,9 @@ remotes::install_github(
 If the download still fails, use **Code → Download ZIP** on GitHub and select the downloaded source archive with `remotes::install_local(file.choose(), upgrade = "never")`.
 
 ## Tested environments
-| Environment | R | spaDesign |
-| --- | --- | --- | --- |
-| Windows with Rtools44 | 4.4.3 | 0.0.0.9000 (`f608197`) | 
-| Ohio Supercomputer Center (OSC), Red Hat Enterprise Linux 9.6, x86-64 | 4.4.0 | 0.0.0.9000 | 
-
-The OSC run used BRISC 1.0.6, Matrix 1.7-4, Seurat 5.4.0.9008, and SeuratObject 5.3.0.9002. 
+- **Windows (RStudio)** — R 4.4.3, Rtools44, spaDesign 0.0.0.9000 (commit `f608197`). GitHub source installation and package loading passed.
+- **Ohio Supercomputer Center (OSC)** — Red Hat Enterprise Linux 9.6 (x86-64), R 4.4.0, spaDesign 0.0.0.9000. 
+The OSC run used BRISC 1.0.6, Matrix 1.7-4, Seurat 5.4.0.9008, and SeuratObject 5.3.0.9002.
 
 ## Quick Start
 ```r
