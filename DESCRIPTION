@@ -41,7 +41,7 @@ Imports:
     clue,
     future.apply,
 	future,
-	pbapply
+	pbapply,
     Rfast,
 	Rcpp
 LinkingTo: Rcpp
